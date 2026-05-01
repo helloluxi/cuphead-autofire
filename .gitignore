@@ -1,0 +1,12 @@
+# Build output
+plugin/bin/
+plugin/obj/
+
+# Packaged releases
+*.zip
+
+# dotnet
+*.nupkg
+
+# Decompiled code
+src/
